@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="author" content="vidya" />
+  <meta name="description" content="Namma Kudla - travel blog demo" />
+  <title>Namma Kudla — Travel Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="logo" href="#">Namma Kudla</a>
+
+      <nav id="main-nav" class="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#posts">Blog</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#guides">Guides</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <h1>Explore Kudla — Local guides, tips & stories</h1>
+      <p>Inspiring travel stories, practical travel guides, and hidden gems from Namma Kudla.</p>
+      <a href="#posts" class="btn">Read Stories</a>
+    </div>
+  </section>
+
+  <!-- SEARCH / FILTER + FEATURED -->
+  <section class="container controls">
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="Search posts by keyword or tag..." aria-label="Search posts">
+      <select id="categorySelect" aria-label="Filter by category">
+        <option value="">All categories</option>
+        <option value="food">Food</option>
+        <option value="heritage">Heritage</option>
+        <option value="beaches">Beaches</option>
+        <option value="adventure">Adventure</option>
+      </select>
+    </div>
+  </section>
+
+  <!-- BLOG POSTS -->
+  <main class="container">
+    <section id="posts" class="posts-grid" aria-live="polite">
+      <!-- JS will render posts here -->
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section id="destinations" class="section">
+      <h2>Popular Destinations</h2>
+      <div class="cards">
+        <article class="card">
+          <img alt="Mangalore beach" src="https://mangaloretourism.in/images/places-to-visit/header/panambur-beach-mangalore-tourism-entry-fee-timings-holidays-reviews-header.jpg">
+          <h3>Panambur Beach</h3>
+          <p>Sunset walks, local snacks and boating activities.</p>
+        </article>
+        <article class="card">
+          <img alt="Old church" src="https://mangalurusmartcity.net/contents/6003574.01464301-565842.257791842.JPG">
+          <h3>St. Aloysius Chapel</h3>
+          <p>Baroque frescos and local history in the old city.</p>
+        </article>
+        <article class="card">
+          <img alt="Local cuisine" src="https://amazingfoodanddrink.com/wp-content/uploads/2024/05/The-Flavours-of-County-Mayos-Coastal-Cuisine_-260204902.jpg">
+          <h3>Local Cuisine Trail</h3>
+          <p>Seafood lanes and authentic Udupi-style meals.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- GUIDES -->
+    <section id="guides" class="section">
+      <h2>Local Guides</h2>
+      <div class="guide-profiles">
+        <div class="guide">
+          <img alt="Guide avatar" src="https://tse1.mm.bing.net/th/id/OIP.PhJZ3bG_3gRcvHqDcmtNlgHaFY?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3">
+          <h4>Ramesh</h4>
+          <p>Heritage & culture specialist. Available for custom tours.</p>
+        </div>
+        <div class="guide">
+          <img alt="Guide avatar" src="https://content.api.news/v3/images/bin/f25e4543d2af89bbf0c38c566820ebaa">
+          <h4>Shweta</h4>
+          <p>Food & market walks. Great for small-group experiences.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2>Contact</h2>
+      <p>Site author: <strong>vidya</strong> — email: <a href="mailto:vidyakulal2007@gmail.com">vidyakulal2007@gmail.com</a></p>
+
+      <form id="contactForm" class="contact-form" aria-label="Contact form">
+        <label>
+          Your name
+          <input name="name" type="text" id="contactName" value="vidya" required>
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" id="contactEmail" value="vidyakulal2007@gmail.com" required>
+        </label>
+        <label>
+          Message
+          <textarea name="message" id="contactMessage" rows="4" placeholder="Say hi or ask about guides..."></textarea>
+        </label>
+        <button type="submit" class="btn">Send Message</button>
+        <div id="contactStatus" role="status" aria-live="polite" class="contact-status"></div>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>© <span id="year"></span> Namma Kudla — created by <strong>vidya</strong></div>
+      <div>Contact: <a href="mailto:vidyakulal2007@gmail.com">vidyakulal2007@gmail.com</a></div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
